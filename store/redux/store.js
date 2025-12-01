@@ -1,0 +1,12 @@
+import { configureStore } from "@reduxjs/toolkit";
+
+import favoritesReducer from "./favoriteSlice";
+
+const store = configureStore({
+  reducer: {
+    favoriteMeals: favoritesReducer
+  },
+})
+
+
+export default store;
